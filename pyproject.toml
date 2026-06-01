@@ -44,7 +44,7 @@ dependencies = [
 gpu = [
   "accelerate>=0.26.0",
   "bitsandbytes>=0.43.0",
-  "colpali-engine==0.3.10",
+  "colpali-engine==0.3.16",
   "numpy>=1.26",
   "PyMuPDF==1.24.10",
   "python-docx>=1.0",
