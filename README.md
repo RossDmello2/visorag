@@ -4,7 +4,7 @@
 
 Vision-first document RAG with ColQwen2, Qwen2.5-VL, Qdrant, and FastAPI for PDF, DOCX, and image question answering and field extraction.
 
-[![CI](https://github.com/RossDmello2/visorag/actions/workflows/ci.yml/badge.svg)](https://github.com/RossDmello2/visorag/actions/workflows/ci.yml)
+[![CI](https://github.com/RossDmello2/visualdocqa-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/RossDmello2/visualdocqa-kit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 VisoRAG is a notebook-originated visual document QA and extraction baseline. It renders documents as page images, embeds the pages with ColQwen2, retrieves relevant pages through an in-memory Qdrant MaxSim collection, and answers with local Qwen2.5-VL through a FastAPI API or CLI. It is meant for developers, students, and researchers who want a source-readable visual RAG reference rather than a hosted multi-user product.
@@ -76,8 +76,8 @@ The Python package in `src/visorag/` is the contributor-friendly extraction of t
 Clone the repository and run the lightweight verification path:
 
 ```bash
-git clone https://github.com/RossDmello2/visorag.git
-cd visorag
+git clone https://github.com/RossDmello2/visualdocqa-kit.git
+cd visualdocqa-kit
 python -m pip install -e ".[dev]"
 python scripts/check_notebook_contract.py
 python scripts/smoke_import.py
@@ -258,7 +258,7 @@ See [docs/THIRD_PARTY_NOTICES.md](docs/THIRD_PARTY_NOTICES.md) for dependency no
 
 ## Current Status
 
-`READY WITH GAPS`: the source package, docs, CI checks, notebook contract, import smoke, mocked tests, local FastAPI health endpoint, and API docs rendering have been verified. Real GPU inference with ColQwen2 and Qwen2.5-VL is documented but not verified in CI, internet-facing deployment requires additional hardening, and an actual repository rename would require owner approval.
+`READY WITH GAPS`: the source package, docs, CI checks, notebook contract, import smoke, mocked tests, local FastAPI health endpoint, API docs rendering, and approved GitHub rename to `visualdocqa-kit` have been verified. Real GPU inference with ColQwen2 and Qwen2.5-VL is documented but not verified in CI, and internet-facing deployment requires additional hardening.
 
 ## License
 

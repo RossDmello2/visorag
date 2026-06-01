@@ -1,12 +1,12 @@
 # Naming And SEO Strategy
 
-Generated for the current public repository: `RossDmello2/visorag`.
+Generated for the public repository now renamed to `RossDmello2/visualdocqa-kit`.
 
 ## Current Identity Audit
 
 | Field | Current state | Assessment |
 | --- | --- | --- |
-| Repo slug | `visorag` | Short and searchable, but close to the established `OpenBMB/VisRAG` project and paper. Do not rename without owner approval. |
+| Repo slug | `visualdocqa-kit` | Approved rename from `visorag`; clearer for beginners and less likely to be confused with the established `OpenBMB/VisRAG` project and paper. |
 | README title | `VisoRAG` | Clear enough for continuity; needs subtitle context to avoid confusion with `VisRAG`. |
 | GitHub description | Vision-first document RAG for PDF/image QA/extraction with ColQwen2, Qwen2.5-VL, Qdrant, and FastAPI. | Strong, but should include DOCX because the source supports DOCX. |
 | Topics | 20 topics, including `vision-rag`, `multimodal-rag`, `document-ai`, `qdrant`, `colqwen2` | Good coverage; swap lower-value `fastapi` and `pdf-processing` for `document-retrieval` and `vision-language-model`. |
@@ -97,20 +97,20 @@ Rejected directions:
 
 ### 1. Best display name: VisualDocQA Kit
 
-- Repo slug if renaming is later approved: `visualdocqa-kit`
+- Approved repo slug: `visualdocqa-kit`
 - Tagline: `Notebook-proven visual document QA packaged as FastAPI and CLI.`
 - GitHub description: `Vision-first document RAG for PDF, DOCX, and image QA/extraction with ColQwen2, Qwen2.5-VL, Qdrant, and FastAPI.`
 - Risk: less memorable than a coined name, but clearest for first-time visitors.
 
 ### 2. Best unique brand direction: RasterRAG
 
-- Repo slug if renaming is later approved: `raster-rag`
+- Alternative repo slug if a future rename is ever considered: `raster-rag`
 - Tagline: `RAG over rendered document pages, not OCR-first text.`
 - Risk: "raster" is precise but less beginner-friendly.
 
 ### 3. Best model-transparent name: PageQwen RAG
 
-- Repo slug if renaming is later approved: `pageqwen-rag`
+- Alternative repo slug if a future rename is ever considered: `pageqwen-rag`
 - Tagline: `Qwen2.5-VL document QA over retrieved page images.`
 - Risk: tightly coupled to Qwen; weaker if the model backend changes.
 
@@ -145,8 +145,8 @@ This intentionally drops `fastapi` and `pdf-processing` from the topic set becau
 
 ## Final Recommendation
 
-Keep the actual GitHub repo slug `visorag` for now. It is already public and linked from package metadata, CI badges, citation metadata, and README URLs. A repository rename could break clones and references, and `RENAME_ALLOWED=true` was not provided.
+The owner explicitly approved the rename with `RENAME_ALLOWED=true`, and the GitHub repository has been renamed from `RossDmello2/visorag` to `RossDmello2/visualdocqa-kit`.
 
-Use "VisualDocQA Kit" as a display subtitle and positioning phrase in README/docs. If the owner later approves a rename, the best candidate is `visualdocqa-kit`.
+Use "VisualDocQA Kit" as the display subtitle and positioning phrase in README/docs. Keep the Python package/import name `visorag` unless a separate package-level rename is explicitly approved.
 
-Do not run rename commands without explicit approval.
+Do not run additional rename commands without explicit approval.
