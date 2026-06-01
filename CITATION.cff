@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use VisoRAG, please cite it using this metadata."
+title: "VisoRAG v8"
+type: software
+authors:
+  - family-names: "Dmello"
+    given-names: "Ross"
+version: "0.1.0"
+date-released: "2026-06-01"
+license: "MIT"
+repository-code: "https://github.com/RossDmello2/visorag"
+abstract: "Vision-first document RAG for PDFs, DOCX files, and images using ColQwen2 retrieval, Qdrant MaxSim, and local Qwen2.5-VL answer generation."
+keywords:
+  - vision-rag
+  - multimodal-rag
+  - document-ai
+  - qwen2-vl
+  - colqwen2
+  - qdrant

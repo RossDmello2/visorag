@@ -1,0 +1,72 @@
+name: Bug report
+description: Report a reproducible problem in VisoRAG.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not attach private documents, API tokens, model credentials, or logs containing secrets.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the bug and the user-visible failure.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction steps
+      description: Provide the smallest safe reproduction you can share.
+      placeholder: |
+        1. Install with ...
+        2. Run ...
+        3. Submit ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: input
+    id: python
+    attributes:
+      label: Python version
+      placeholder: "3.12.6"
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: "Windows 11, Ubuntu 24.04, macOS 15"
+  - type: input
+    id: gpu
+    attributes:
+      label: GPU/CUDA runtime
+      placeholder: "Dev-only checks, Colab T4, CUDA 12.x, etc."
+  - type: dropdown
+    id: document-type
+    attributes:
+      label: Document type
+      options:
+        - pdf
+        - docx
+        - png
+        - jpg/jpeg
+        - not applicable
+  - type: dropdown
+    id: query-type
+    attributes:
+      label: Query type
+      options:
+        - factual
+        - summary
+        - extraction
+        - not applicable
+  - type: textarea
+    id: logs
+    attributes:
+      label: Sanitized logs or error output
+      description: Remove secrets, private document text, and local tokens before posting.

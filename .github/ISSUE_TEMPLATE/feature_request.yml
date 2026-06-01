@@ -1,0 +1,35 @@
+name: Feature request
+description: Suggest a VisoRAG feature or improvement.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user or contributor problem does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposed
+    attributes:
+      label: Proposed behavior
+      description: What should change?
+    validations:
+      required: true
+  - type: checkboxes
+    id: contract-impact
+    attributes:
+      label: Contract impact
+      options:
+        - label: This may change `process_request()`.
+        - label: This may change API responses.
+        - label: This may change supported file types.
+        - label: This may change query types.
+        - label: This may change notebook behavior.
+        - label: This is docs/tests/tooling only.
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification plan
+      description: What static, unit, API, browser, or GPU checks should cover this?

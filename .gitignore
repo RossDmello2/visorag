@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Environments and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# Runtime artifacts
+outputs/
+uploads/
+tmp/
+data/
+datasets/
+.cache/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.html
+
+# Model/data artifacts
+models/
+*.safetensors
+*.bin
+*.onnx
+*.pt
+*.pth
+*.gguf
+*.npy
+*.npz
+*.faiss
+*.pkl
+*.pickle
+
+# Private documents and archives
+*.pdf
+*.docx
+*.csv
+*.xlsx
+*.zip
+*.tar
+*.tar.gz
+!docs/**/*.md
+!examples/README.md
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
