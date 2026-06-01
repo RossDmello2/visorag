@@ -21,6 +21,13 @@ python -m pytest
 
 These checks do not download or run GPU models. Real ColQwen2 and Qwen2.5-VL verification should be done separately on a CUDA machine and marked clearly in the pull request.
 
+## Behavior Changes
+
+- Edit the notebook when changing the authoritative workflow.
+- Edit `src/visorag/` when changing the maintainable package surface.
+- Update tests whenever public request validation, response contracts, supported file types, query types, or lazy-loading behavior changes.
+- If the package intentionally diverges from the notebook, document the migration in `docs/source-of-truth.md` and the pull request.
+
 ## Pull Request Checklist
 
 - Notebook JSON parses and code cells AST-parse without executing GPU models.

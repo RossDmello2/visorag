@@ -2,6 +2,8 @@
 
 This guide is for a fresh clone of VisoRAG.
 
+Dev-only checks do not need a `.env` file. Real serving should always set `VISORAG_API_TOKEN`; placeholder values such as `change-me` or `test_bearer_123` are not deployment values.
+
 ## What You Can Verify Without a GPU
 
 The default development install is lightweight. It verifies packaging, import safety, API contracts, notebook structure, and mocked tests. It does not download or run ColQwen2 or Qwen2.5-VL.
@@ -12,6 +14,8 @@ python scripts/check_notebook_contract.py
 python scripts/smoke_import.py
 python -m pytest
 ```
+
+This proves the package and public contracts, not real model inference.
 
 ## Real Inference Requirements
 

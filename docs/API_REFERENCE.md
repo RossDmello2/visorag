@@ -42,6 +42,13 @@ Multipart form fields:
 | `document_type` | No | Defaults to the uploaded file extension in the API |
 | `top_k` | No | Integer from `1` to `20`; defaults to `5` |
 
+Runtime limits:
+
+- Uploads default to 25 MB.
+- Documents default to 200 rendered pages maximum.
+- Queries are serialized by a process-level lock.
+- Qdrant state is in memory and scoped to the request.
+
 Example:
 
 ```bash
@@ -70,6 +77,14 @@ Extraction responses are flat JSON:
 
 Errors:
 
+API validation and authentication errors can return only `error` and `detail` because the pipeline has not started:
+
+```json
+{"error": "unauthorized", "detail": "Missing Bearer token."}
+```
+
+Pipeline errors include a `request_id`:
+
 ```json
 {
   "request_id": "uuid",
@@ -77,3 +92,15 @@ Errors:
   "detail": "top_k must be between 1 and 20."
 }
 ```
+
+## Status Codes
+
+| Code | Meaning |
+| --- | --- |
+| `200` | Successful health check, service metadata, factual/summary answer, or extraction JSON. |
+| `400` | Missing query/file, unsupported file type, invalid `top_k`, invalid document/query type, or document type mismatch. |
+| `401` | Missing or invalid bearer token. |
+| `413` | Upload exceeds `VISORAG_MAX_UPLOAD_BYTES`. |
+| `422` | Document rendering produced no pages or retrieval returned no pages. |
+| `500` | Embedding, Qdrant, or unexpected pipeline failure. |
+| `503` | Local Qwen2.5-VL inference failed or is unavailable. |

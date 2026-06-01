@@ -16,6 +16,8 @@ VisoRAG is a GPU-backed Python API. Treat it as a long-running service, not a st
 - Public internet exposure of the raw Uvicorn server.
 - Serverless hosting that cannot provide persistent GPU runtime or large model downloads.
 - Multi-user production workloads without a real auth layer, quotas, audit logs, and request isolation.
+- Using the fallback demo token or placeholder `.env.example` values.
+- Processing sensitive documents while request logs include filenames or query snippets.
 
 ## Local Service Command
 
@@ -30,7 +32,7 @@ Use `127.0.0.1` for local-only testing.
 
 - Replace the example token with a high-entropy secret.
 - Restrict CORS in `api/app.py` or at the gateway.
-- Disable sensitive request/response logging.
+- Disable or restrict sensitive request/response logging. The current runtime may log filenames and query snippets.
 - Keep uploaded files and rendered page images out of source control and CI artifacts.
 - Patch dependencies and model runtime packages regularly.
 - Review upstream model and package licenses before redistribution.

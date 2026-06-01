@@ -28,7 +28,13 @@ Factual and summary modes return:
 {"answer": "string"}
 ```
 
-Errors return:
+API validation and auth errors return:
+
+```json
+{"error": "code", "detail": "message"}
+```
+
+Pipeline errors return:
 
 ```json
 {"request_id": "uuid", "error": "code", "detail": "message"}

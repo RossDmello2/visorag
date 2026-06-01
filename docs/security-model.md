@@ -1,6 +1,6 @@
 # Security Model
 
-VisoRAG is a local-first document AI service. It should not be exposed directly to the public internet without additional controls.
+VisoRAG is a GPU-backed document AI service intended for controlled local or private deployments. It should not be exposed directly to the public internet without additional controls.
 
 ## Trust Boundaries
 
@@ -9,6 +9,7 @@ VisoRAG is a local-first document AI service. It should not be exposed directly 
 - PDF and DOCX parsing depends on third-party libraries and local LibreOffice for DOCX conversion.
 - The FastAPI bearer token is a local access control, not a full user-auth system.
 - The model runtime downloads and executes large ML dependencies and model artifacts.
+- Runtime logs may expose uploaded filenames and query snippets unless logging is disabled or isolated.
 
 ## Required Controls Before Deployment
 
